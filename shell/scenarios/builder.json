@@ -1,0 +1,50 @@
+{
+  "id": "builder",
+  "name": "建造",
+  "description": "建造：按已过审的方案把场景真的建出来——生成、干跑、出落地单、落笔、验收、回滚。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 3,
+  "panels": [
+    {
+      "id": "bd-out",
+      "title": "产出台",
+      "type": "file",
+      "mode": "local",
+      "root": "scenes\\建造\\产出",
+      "startDir": "scenes\\建造\\产出",
+      "drives": true,
+      "viewPanel": "bd-view",
+      "col": 3,
+      "row": 1,
+      "w": 1,
+      "h": 3
+    },
+    {
+      "id": "bd-view",
+      "title": "预览",
+      "type": "view",
+      "filesPanel": "bd-out",
+      "emptyMsg": "点左边「产出台」里的 md / json，内容摊在这里。",
+      "col": 1,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "bd-ai",
+      "title": "AI·建造",
+      "type": "harness",
+      "sessionTitle": "建造",
+      "pinTarget": [
+        "建造"
+      ],
+      "sessionId": null,
+      "col": 1,
+      "row": 4,
+      "w": 3,
+      "h": 2
+    }
+  ],
+  "first": false
+}

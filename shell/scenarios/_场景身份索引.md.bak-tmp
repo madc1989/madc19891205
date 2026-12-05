@@ -1,0 +1,38 @@
+# 场景身份索引
+
+## 一、怎么用
+
+> 这是**唯一对照表**：场景 id ↔ 面板 id ↔ 会话 id ↔ 定位卡 ↔ 主技能。
+> 加了 / 改了场景 json，要同步补一行（见 `场景\_新建场景说明.md`）。
+> `我是谁.mjs` 与 `sessions.mjs --check` 都以这张表为准；`sessions.mjs --rotate` 换会话时，这里那行会被自动改。
+
+## 二、场景名册
+
+| 场景 id | 面板 id | 面板标题 | 会话名（pinTarget 首项） | 会话 id | 定位卡 | 主技能 |
+|---|---|---|---|---|---|---|
+| `command` | `cmd-chat` | AI·命令 | 命令 | `session-7d7a481a-f9a2-4f4d-ae17-648d3cf875aa` | `scenarios\command-context.md` | command |
+| `bilibili` | `bv-ai` | B站 | B站 | `session-18b4f887-3117-4ccc-843b-590eef63baa5` | `scenarios\bilibili-context.md` | bilibili |
+| `self-review` | `sr-ai` | AI·自我复盘 | 自我复盘 | `session-b4006f83-4276-4898-9e72-853eb98acf49` | `scenarios\self-review-context.md` | self-review |
+| `pc-cleanup` | `pc-ai` | AI·本地电脑 | 本地电脑 | `session-d3a236bc-2def-4f06-a632-3cbc8623b677` | `scenarios\pc-cleanup-context.md` | pc-cleanup |
+| `research` | `research-split` | 拆 | 研究 | `session-5ee1bd7e-42a4-4433-870f-2d5852800831` | `scenarios\research-context.md` | research |
+| `investigate` | `inv-ai` | AI·调查 | 调查 | `session-ea2b401d-57fa-4c62-aec1-df6c5af36784` | `scenarios\investigate-context.md` | investigate |
+| `review` | `review-ai` | AI·审阅 | 审阅 | `session-c575a059-1d77-4810-874b-88259c93aa22` | `scenarios\review-context.md` | review |
+| `monitor` | `mt-ai` | AI·监视 | 监视 | `session-5cb731c0-ac58-4fc5-9cc4-b282ada5cc55` | `scenarios\monitor-context.md` | monitor |
+| `video-breakdown` | `vd-ai` | AI·视频分解 | 视频分解 | `session-46936f5b-4bf7-4c7e-948b-205ce2b46479` | `scenarios\video-breakdown-context.md` | video-breakdown |
+| `builder` | `bd-ai` | AI·建造 | 建造 | `session-d26a2b63-3d72-4d19-8190-71490ffc0466` | `scenarios\builder-context.md` | builder |
+
+## 三、建会话
+
+```powershell
+node 外壳\scripts\建会话.mjs --title "命令" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "B站" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "自我复盘" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "本地电脑" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "研究" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "调查" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "审阅" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "监视" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "视频分解" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\建会话.mjs --title "建造" --cwd "D:\work\NEW\Starworkbench"
+node 外壳\scripts\sessions.mjs --check
+```

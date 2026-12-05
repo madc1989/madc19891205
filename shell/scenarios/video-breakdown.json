@@ -1,0 +1,66 @@
+{
+  "_说明": "【视频分解 · 产出台】2026-11-24 23:48 MD 发红框草图定版：左半列从上到下整条给「网页界面」（vd-web 跨满全高），右上保留「看 + 素材」，右下放「AI 对话框」（vd-ai 挪到右下）。网页面板 float:true 挂 ⧉ 浮动按钮可拖大，标题栏下地址栏可粘网址回车转到；默认网址始终是配置起始页（B站首页），地址栏只改本次、不写回 json、不记 localStorage。素材面板 root=Work Setting\\视频分解，开局落在 收集\\。vd-ai 的 id/会话 id 保持不变（权限表 ALIAS、身份索引、定位卡都按它登记）。",
+  "id": "video-breakdown",
+  "name": "视频分解",
+  "description": "视频分解：给我一条视频（本机文件或链接），还你一份能查的逐句稿。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 6,
+  "panels": [
+    {
+      "id": "vd-web",
+      "title": "网页视频",
+      "type": "embed",
+      "url": "https://www.bilibili.com",
+      "userAgent": "chrome",
+      "embedToggle": false,
+      "float": true,
+      "failHint": "打不开：① 检查网络 ② 点右上角「🌐 浏览器打开」",
+      "col": 1,
+      "row": 1,
+      "w": 3,
+      "h": 5
+    },
+    {
+      "id": "vd-view",
+      "title": "看",
+      "type": "view",
+      "hint": "预览位",
+      "emptyMsg": "点右边「素材」里的 内容.md，逐句稿就摊在这里（可改、可存）。",
+      "filesPanel": "vd-files",
+      "col": 4,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "vd-files",
+      "title": "素材",
+      "type": "file",
+      "mode": "local",
+      "root": "scenes\\视频分解",
+      "viewPanel": "vd-view",
+      "drives": true,
+      "startDir": "scenes\\视频分解\\收集",
+      "col": 6,
+      "row": 1,
+      "w": 1,
+      "h": 3
+    },
+    {
+      "id": "vd-ai",
+      "title": "AI·视频分解",
+      "type": "harness",
+      "sessionTitle": "视频分解",
+      "pinTarget": [
+        "视频分解"
+      ],
+      "sessionId": null,
+      "col": 4,
+      "row": 4,
+      "w": 3,
+      "h": 2
+    }
+  ],
+  "first": false
+}

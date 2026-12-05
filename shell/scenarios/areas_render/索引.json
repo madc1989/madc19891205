@@ -1,0 +1,100 @@
+{
+ "areas": [
+  {
+   "id": "command",
+   "name": "命令",
+   "owner": "cmd-chat",
+   "memory": "Work Setting/命令/.mnemon",
+   "file": "areas_render/command.md",
+   "panel": "cmd-chat"
+  },
+  {
+   "id": "bilibili",
+   "name": "B站",
+   "owner": "bv-ai",
+   "memory": "Work Setting/B站/.mnemon",
+   "file": "areas_render/bilibili.md",
+   "panel": "bv-ai"
+  },
+  {
+   "id": "self-review",
+   "name": "自我复盘",
+   "owner": "sr-ai",
+   "memory": "Work Setting/自我复盘/.mnemon",
+   "file": "areas_render/self-review.md",
+   "panel": "sr-ai"
+  },
+  {
+   "id": "pc-cleanup",
+   "name": "本地电脑",
+   "owner": "pc-ai",
+   "memory": "Work Setting/本地电脑/.mnemon",
+   "file": "areas_render/pc-cleanup.md",
+   "panel": "pc-ai"
+  },
+  {
+   "id": "research",
+   "name": "研究",
+   "owner": "research-split",
+   "memory": "Work Setting/研究/.mnemon",
+   "file": "areas_render/research.md",
+   "panel": "research-split"
+  },
+  {
+   "id": "investigate",
+   "name": "调查",
+   "owner": "inv-ai",
+   "memory": "Work Setting/调查/.mnemon",
+   "file": "areas_render/investigate.md",
+   "panel": "inv-ai"
+  },
+  {
+   "id": "review",
+   "name": "审阅",
+   "owner": "review-ai",
+   "memory": "Work Setting/审阅/.mnemon",
+   "file": "areas_render/review.md",
+   "panel": "review-ai"
+  },
+  {
+   "id": "monitor",
+   "name": "监视",
+   "owner": "mt-ai",
+   "memory": "Work Setting/监视/.mnemon",
+   "file": "areas_render/monitor.md",
+   "panel": "mt-ai"
+  },
+  {
+   "id": "video-breakdown",
+   "name": "视频分解",
+   "owner": "vd-ai",
+   "memory": "Work Setting/视频分解/.mnemon",
+   "file": "areas_render/video-breakdown.md",
+   "panel": "vd-ai"
+  },
+  {
+   "id": "builder",
+   "name": "建造",
+   "owner": "bd-ai",
+   "memory": "Work Setting/建造/.mnemon",
+   "file": "areas_render/builder.md",
+   "panel": "bd-ai"
+  },
+  {
+   "id": "evolution",
+   "name": "进化",
+   "owner": "evo-ai",
+   "memory": "Work Setting/进化/.mnemon",
+   "file": "areas_render/evolution.md",
+   "panel": "evo-ai"
+  },
+  {
+   "id": "timer",
+   "name": "定时器",
+   "owner": "tm-ai",
+   "memory": "Work Setting/定时器/.mnemon",
+   "file": "areas_render/timer.md",
+   "panel": "tm-ai"
+  }
+ ]
+}

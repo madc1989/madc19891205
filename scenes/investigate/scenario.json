@@ -1,0 +1,53 @@
+{
+  "_说明": "【调查 · 纯对外】按需求上网找现成的东西，写成建议单，回执给命令台。2026-11-22 机主定：只对外不看本地 —— 看了就会被「我们有 XX」带偏。布局照 research：看放左边 2 列，建议单放右边 1 列，AI 在下排。建议单面板 root/startDir 都指 Work Setting\\调查\\建议，开局就落在单子上。",
+  "id": "investigate",
+  "name": "调查",
+  "description": "纯对外：接需求 → 上网找 → 每条过四关（一手出处 / 维护状态 / 许可证 / 有人用过）→ 写建议单 → 回执给命令台。不碰本地、不出方案、不下载。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 3,
+  "panels": [
+    {
+      "id": "inv-out",
+      "title": "建议单",
+      "type": "file",
+      "mode": "local",
+      "root": "scenes\\调查\\建议",
+      "viewPanel": "inv-view",
+      "drives": true,
+      "startDir": "scenes\\调查\\建议",
+      "col": 3,
+      "row": 1,
+      "w": 1,
+      "h": 3
+    },
+    {
+      "id": "inv-view",
+      "title": "看",
+      "type": "view",
+      "hint": "预览位",
+      "emptyMsg": "点右边「建议单」里的文件，内容就摊在这里（文本能直接改、能存盘）。",
+      "filesPanel": "inv-out",
+      "col": 1,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "inv-ai",
+      "title": "AI·调查",
+      "sub": "",
+      "type": "harness",
+      "col": 1,
+      "row": 4,
+      "w": 3,
+      "h": 2,
+      "sessionTitle": "调查",
+      "pinTarget": [
+        "调查"
+      ],
+      "sessionId": null
+    }
+  ],
+  "first": false
+}

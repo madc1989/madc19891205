@@ -1,0 +1,54 @@
+{
+  "_说明": "【研究台 · 纯上游】把模糊需求拆成能审、能建的八格方案，回执给命令台。2026-11-22 改版：原三块（星云 + AI）换成老研究台的路子——去掉神经星云（那是命令台专属，它是路由台才需要全台地图），改「出方案 / 看 / 拆」三块。老版有「收件」，机主 2026-11-22 定不收件（他不往目录里拖东西），材料直接在我们对话里说。research-out 的 viewPanel 指向 research-view：2026-11-22 14:06 机主说预览位太窄，左右对调 —— 「看」放左边 2 列，「出方案」挪到右边 1 列。 | 2026-11-22 14:10 修正：新渲染器认的是 drives（不是老树那套 treeDrives），也没有 startDir —— 原来配了 treeDrives 等于没配，面板卡在 root 退不上去。现改成 drives:true，面板开局停在「此电脑」，双击进盘、↑ 上级回盘根再回此电脑；root 仍留作路径标签基准（⌂ 回研究）。 | 2026-11-22 14:17 机主定：默认落在 Work Setting\\研究，同时仍要能退到「此电脑」。新渲染器原本二选一，已给 renderers.js 补 startDir 支持（开局 load(startDir)，↑ 上级仍可退到盘根再回此电脑）。 | 2026-11-22 14:24 会话回填：建会话.mjs 那条（56b9b067）落在不存在的工作区 Ontology\\壳\\工作区，面板认不出、退回同名老会话 2638178f（建于 11-21 09:08，工作区 --D-work-NEW\\Starworkbench--）。以实际在跑的那条为准，三处登记同步。pinTarget 同时写「研究」「研究台」（老会话标题是研究台）。 | 2026-11-22 14:31 再修：sessionTitle 也要跟着改成「研究台」—— 登记里的 sessionTitle 和会话真标题（研究台）不一致，sessions.mjs --check 会判「会切错会话」。 | 2026-12-02：会话真标题已改回「研究」（索引 §二 也早已是「研究」），sessionTitle 跟着改成「研究」，sessions.mjs --check 恢复 11/11 通过。",
+  "id": "research",
+  "name": "研究",
+  "description": "纯上游研究台：接需求 → 调查（现状事实 + 现成资源两张表）→ 写八格方案 → 回执给命令台。不派单、不建、不改、不管结果。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 3,
+  "panels": [
+    {
+      "id": "research-out",
+      "title": "出方案",
+      "type": "file",
+      "mode": "local",
+      "root": "scenes\\研究",
+      "viewPanel": "research-view",
+      "col": 3,
+      "row": 1,
+      "w": 1,
+      "h": 3,
+      "drives": true,
+      "startDir": "scenes\\研究"
+    },
+    {
+      "id": "research-view",
+      "title": "看",
+      "type": "view",
+      "hint": "预览位",
+      "emptyMsg": "点左边「出方案」里的文件，内容就摊在这里（文本能直接改、能存盘）。",
+      "filesPanel": "research-out",
+      "col": 1,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "research-split",
+      "title": "拆",
+      "sub": "",
+      "type": "harness",
+      "col": 1,
+      "row": 4,
+      "w": 3,
+      "h": 2,
+      "sessionTitle": "研究",
+      "pinTarget": [
+        "研究",
+        "研究台"
+      ],
+      "sessionId": null
+    }
+  ],
+  "first": false
+}

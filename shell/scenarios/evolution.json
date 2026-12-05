@@ -1,0 +1,50 @@
+{
+  "id": "evolution",
+  "name": "进化",
+  "description": "进化：归纳器 + 授权范围内的机主代理人——读整张 skill 与结果、归纳偏差，L2 直发改动单、写自己 §五；≥3 场景/跨跳/链外一律拒；只判界、不结案。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 3,
+  "panels": [
+    {
+      "id": "evo-out",
+      "title": "产出台",
+      "type": "file",
+      "mode": "local",
+      "root": "scenes\\进化\\产出",
+      "startDir": "scenes\\进化\\产出",
+      "drives": true,
+      "viewPanel": "evo-view",
+      "col": 3,
+      "row": 1,
+      "w": 1,
+      "h": 3
+    },
+    {
+      "id": "evo-view",
+      "title": "预览",
+      "type": "view",
+      "filesPanel": "evo-out",
+      "emptyMsg": "点左边「产出台」里的 md / json，内容摊在这里。",
+      "col": 1,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "evo-ai",
+      "title": "AI·进化",
+      "type": "harness",
+      "sessionTitle": "进化",
+      "pinTarget": [
+        "进化"
+      ],
+      "sessionId": null,
+      "col": 1,
+      "row": 4,
+      "w": 3,
+      "h": 2
+    }
+  ],
+  "first": false
+}

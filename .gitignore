@@ -1,0 +1,24 @@
+# 运行数据与依赖：不进仓库
+node_modules/
+data/
+captures/
+logs/
+*.log
+*.log.prev
+.DS_Store
+Thumbs.db
+
+# 会话 / 记忆 / 凭据（各机器自己长出来）
+.dsh/
+sessions/
+storages/
+attachments/
+*credential*
+*credentials*
+*.key
+.env
+.env.*
+
+# 本地配置（从 config.example.json 复制）
+config.json
+config.local.json

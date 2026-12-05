@@ -1,0 +1,9 @@
+Starworkbench（星作工作台）
+
+外壳（shell/）的基础来自开源项目 luanyujia-workbench（"淋雨家的工作台"），MIT 许可：
+https://github.com/mashanglinyu/luanyujia-workbench
+
+本项目在其基础上重写并扩展为 12 个场景的版本。原项目版权声明见 LICENSE。
+
+场景技能卡（scenes/*/skills/）、工具集（tools/）、场景面板（scenes/*/scenario.json）
+为本项目内容。

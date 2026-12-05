@@ -1,0 +1,88 @@
+{
+ "areas": [
+  {
+   "panel": "cmd-chat",
+   "scene": "命令",
+   "privateMemory": [
+    "Work Setting\\命令\\.mnemon"
+   ]
+  },
+  {
+   "panel": "bv-ai",
+   "scene": "B站",
+   "privateMemory": [
+    "Work Setting\\B站\\.mnemon"
+   ]
+  },
+  {
+   "panel": "sr-ai",
+   "scene": "自我复盘",
+   "privateMemory": [
+    "Work Setting\\自我复盘\\.mnemon"
+   ]
+  },
+  {
+   "panel": "pc-ai",
+   "scene": "本地电脑",
+   "privateMemory": [
+    "Work Setting\\本地电脑\\.mnemon"
+   ]
+  },
+  {
+   "panel": "research-split",
+   "scene": "研究",
+   "privateMemory": [
+    "Work Setting\\研究\\.mnemon"
+   ]
+  },
+  {
+   "panel": "inv-ai",
+   "scene": "调查",
+   "privateMemory": [
+    "Work Setting\\调查\\.mnemon"
+   ]
+  },
+  {
+   "panel": "review-ai",
+   "scene": "审阅",
+   "privateMemory": [
+    "Work Setting\\审阅\\.mnemon"
+   ]
+  },
+  {
+   "panel": "mt-ai",
+   "scene": "监视",
+   "privateMemory": [
+    "Work Setting\\监视\\.mnemon"
+   ]
+  },
+  {
+   "panel": "vd-ai",
+   "scene": "视频分解",
+   "privateMemory": [
+    "Work Setting\\视频分解\\.mnemon"
+   ]
+  },
+  {
+   "panel": "bd-ai",
+   "scene": "建造",
+   "privateMemory": [
+    "Work Setting\\建造\\.mnemon"
+   ]
+  },
+  {
+   "panel": "evo-ai",
+   "scene": "进化",
+   "privateMemory": [
+    "Work Setting\\进化\\.mnemon"
+   ]
+  },
+  {
+   "panel": "tm-ai",
+   "scene": "定时器",
+   "privateMemory": [
+    "Work Setting\\定时器\\.mnemon"
+   ]
+  }
+ ]
+}

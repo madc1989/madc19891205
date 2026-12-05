@@ -1,0 +1,53 @@
+{
+  "_说明": "【审阅 · 把关台】只判「这份东西能不能进下一步」，不改文件、不重做、不扩写。布局照 investigate：看放左边 2 列，文件放右边 1 列，AI 在下排。文件面板 root=Work Setting\\（别人的产出散在各场景下，只读浏览），开局落在 Work Setting\\ 总览。",
+  "id": "review",
+  "name": "审阅",
+  "description": "把关台：接命令台派来的一份东西 → 进门查材料 → 只问一个固定问题 → 出门给三档（过 / 带条件过 / 打回）。不改文件、不重做、不扩写。",
+  "layout": "grid",
+  "theme": "dark",
+  "cols": 3,
+  "panels": [
+    {
+      "id": "rev-files",
+      "title": "场景文件",
+      "type": "file",
+      "mode": "local",
+      "root": "<WORKBENCH>\\Work Setting",
+      "viewPanel": "rev-view",
+      "drives": true,
+      "startDir": "<WORKBENCH>\\Work Setting",
+      "col": 3,
+      "row": 1,
+      "w": 1,
+      "h": 3
+    },
+    {
+      "id": "rev-view",
+      "title": "看",
+      "type": "view",
+      "hint": "预览位",
+      "emptyMsg": "点右边「场景文件」里的文件，内容就摊在这里（别人的产出只能看，不改）。",
+      "filesPanel": "rev-files",
+      "col": 1,
+      "row": 1,
+      "w": 2,
+      "h": 3
+    },
+    {
+      "id": "review-ai",
+      "title": "AI·审阅",
+      "sub": "",
+      "type": "harness",
+      "col": 1,
+      "row": 4,
+      "w": 3,
+      "h": 2,
+      "sessionTitle": "审阅",
+      "pinTarget": [
+        "审阅"
+      ],
+      "sessionId": null
+    }
+  ],
+  "first": false
+}
